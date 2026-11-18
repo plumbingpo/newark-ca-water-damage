@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://newarkrestorationco.com/sitemap.xml
